@@ -16,3 +16,7 @@ Nikkei 225) and crash events (Black Monday crash, dot-com crash, 2007-
 08 crash and COVID-19 crash). Furthermore, we include an introduction
 to persistent homology so the reader can understand this paper without
 knowing TDA.
+
+## Optional example
+
+[Select a market event and plot PHTI around it](examples/history_builder/README.md) using the existing notebook function.
